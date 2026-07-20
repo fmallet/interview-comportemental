@@ -17,6 +17,10 @@ Tout ce que dit un candidat n'a pas la même valeur. Chaque élément de répons
 | **C** | **Généralité / auto-portrait** — le candidat parle de lui en général, au présent de vérité | « Je suis quelqu'un de très calme avec les clients difficiles » | Quasi nulle |
 | **D** | **Hypothétique, esquive ou absence de réponse** — le candidat répond au conditionnel, change de sujet, ou n'a aucun exemple | « Je pense que je commencerais par écouter le client » | Nulle — et l'absence d'exemple est elle-même une information |
 
+## Au-dessus du A : la preuve directe
+
+Toute l'échelle reste du déclaratif — même un A est un *récit* de comportement, pas un comportement observé. Deux moyens d'aller plus haut (voir [[preuves-directes]]) : l'échantillon de travail (on observe au lieu d'écouter) et la référence structurée qui confirme un récit A. Quand une décision se joue sur un attribut éliminatoire, chercher une preuve directe avant de conclure.
+
 ## Règles d'usage
 
 - **En entretien** : une réponse B ou C n'est pas une impasse, c'est un déclencheur de relance ([[sequencage-star]]). L'objectif est de faire monter chaque réponse vers A. On ne cote qu'après avoir relancé.

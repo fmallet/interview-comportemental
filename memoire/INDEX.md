@@ -13,6 +13,7 @@
 - [Biais de l'évaluateur](methode/biais-evaluateur.md) — halo, contamination, similarité — et les parades.
 - [Attributs observables](methode/attributs-observables.md) — transformer un attribut vague en comportements évaluables + échelle de cotation.
 - [Profil de matching](methode/profil-matching.md) — format standard du rapport d'analyse candidat.
+- [Preuves directes](methode/preuves-directes.md) — échantillon de travail et prise de références structurée, au-delà du déclaratif de l'entretien.
 
 ## Postes
 *(aucune fiche de poste pour l'instant — créées via /fiche-poste)*

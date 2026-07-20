@@ -16,6 +16,7 @@ Pour chaque attribut retenu dans une fiche de poste, exiger les 4 éléments :
 2. **2-4 comportements observables** : formulés en verbes d'action au passé, tels qu'on pourrait les entendre dans une réponse de candidat.
 3. **Le contre-comportement** : ce qu'on verrait chez un candidat qui n'a PAS l'attribut — aussi important que le positif, c'est lui qu'on cherche dans les points de vigilance.
 4. **Le faux positif** : la version excessive ou déguisée de l'attribut (ex : l'« électron libre » pour l'autonomie, le « paillasson » pour le sens du service).
+5. **La grille de cotation ancrée** : à quoi ressemble concrètement un 4, un 3, un 2, un 1 *pour cet attribut*, construite à partir des comportements et contre-comportements ci-dessus. C'est elle qui fait converger deux évaluateurs — l'échelle générique en bas de ce fichier n'est que le filet de sécurité.
 
 ### Exemple : « bonne gestion des conflits » (poste office manager en petite structure)
 
@@ -24,6 +25,7 @@ Pour chaque attribut retenu dans une fiche de poste, exiger les 4 éléments :
 - ✅ Comportements : a déjà affronté une personne agressive sans se laisser déborder ni surenchérir ; a déjà dit non à une demande client tout en gardant la relation ; a déjà reconnu un tort et réparé sans se cacher.
 - ✅ Contre-comportement : évite le client mécontent en espérant que ça passe ; promet n'importe quoi pour acheter la paix ; escalade systématiquement à son responsable.
 - ✅ Faux positif : le « dur » qui gagne tous ses bras de fer mais laisse des clients humiliés derrière lui.
+- ✅ Ancres de cotation : 4 = deux récits récents de refus client sans dégradation de la relation, résultats vérifiables ; 3 = un récit solide, rien de contradictoire ; 2 = exemples flous, anciens, ou où le conflit a été porté par quelqu'un d'autre ; 1 = évitement, promesses intenables ou escalade systématique observés dans les récits.
 
 ## Règles de sélection des attributs
 
@@ -32,9 +34,9 @@ Pour chaque attribut retenu dans une fiche de poste, exiger les 4 éléments :
 - Pondérer : 1-2 attributs **éliminatoires** (rédhibitoires si absents), les autres **importants**. Ça force le vrai débat au moment du choix, pas au moment du débrief.
 - « Fit culturel », « état d'esprit », « savoir-être » ne sont pas des attributs : exiger la décomposition.
 
-## Échelle de cotation (1-4, sans milieu)
+## Échelle de cotation générique (1-4, sans milieu)
 
-Échelle paire volontairement : pas de 3/5 refuge. Chaque note s'accompagne du niveau de preuve ([[hierarchie-des-preuves]]).
+Échelle paire volontairement : pas de 3/5 refuge. Chaque note s'accompagne du niveau de preuve ([[hierarchie-des-preuves]]). C'est le filet de sécurité : dès qu'un attribut a sa grille ancrée (élément 5 ci-dessus), c'est elle qui fait foi.
 
 | Note | Signification |
 |---|---|

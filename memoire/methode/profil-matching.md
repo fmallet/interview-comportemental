@@ -43,6 +43,8 @@ Fiabilité du profil : haute / moyenne / faible.
 
 ## Règles de production
 
+- Le profil s'ouvre par l'encart « analyse assistée par IA — avis consultatif : la décision appartient aux évaluateurs » ([[biais-evaluateur]], section biais de l'outil).
+- Le profil n'est produit qu'après les cotations séparées des évaluateurs : lu avant de coter, il contamine (même verrou que le débrief).
 - Chaque affirmation du profil doit être traçable à une réponse précise du candidat. Pas de « il semble », « on sent que » — que du « il a dit / fait ».
 - Pondérer chaque preuve par ancienneté et proximité de contexte ([[entretien-comportemental]]).
 - Si les cotations séparées des évaluateurs existent, intégrer leurs écarts dans les points de vigilance.

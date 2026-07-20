@@ -20,7 +20,7 @@ Prérequis : une fiche de poste dans `memoire/postes/`. Sinon, propose `/fiche-p
    - Deux attributs qui se recouvrent → fusionne.
    - Plus de 6 → « lesquels sacrifie-t-on ? un entretien d'une heure ne peut pas tout creuser ».
 
-4. **Spécifie chaque attribut retenu** selon le format de [[attributs-observables]] : définition contextualisée à l'entreprise, 2-4 comportements observables au passé, contre-comportement, faux positif.
+4. **Spécifie chaque attribut retenu** selon le format de [[attributs-observables]] : définition contextualisée à l'entreprise, 2-4 comportements observables au passé, contre-comportement, faux positif, et grille de cotation ancrée (à quoi ressemble un 4, un 3, un 2, un 1 pour cet attribut précis).
 
 5. **Fais pondérer** : 1-2 attributs éliminatoires maximum, le reste en important. Si l'utilisateur veut tout mettre en éliminatoire, rappelle que ça revient à ne rien pondérer.
 

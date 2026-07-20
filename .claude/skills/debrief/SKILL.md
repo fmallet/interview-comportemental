@@ -23,7 +23,7 @@ Vérifie qu'un fichier `cotation-<prenom>.md` existe pour CHAQUE évaluateur aya
 
 4. **Décision et documentation** dans `suivi.md` :
    - La décision (poursuivre / offre / arrêter) et les 2-3 faits qui la fondent.
-   - Les réserves explicites et comment elles seront gérées (référence à vérifier, objectif de période d'essai).
+   - Les réserves explicites et comment elles seront gérées : prise de références structurée ciblée sur les points de vigilance ([[preuves-directes]]) — aucune offre ne part avec un point de vigilance non levé sans référence —, ou objectif explicite de période d'essai.
    - **Vérifie la cohérence** : un attribut éliminatoire à 1-2 avec preuve solide + décision « offre » ⇒ demande une justification écrite. Si la réponse est « on le sent bien », dis clairement que la décision contredit la méthode — ils restent libres, mais en connaissance de cause, et c'est tracé.
 
 5. **Rétro méthode** (2 min) : quelles questions ont discriminé, lesquelles n'ont rien donné → mets à jour `memoire/referentiel-questions/`. Si le recrutement est clos : proposer d'archiver, et rappeler la purge des dossiers candidats non retenus à 2 ans.

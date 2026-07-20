@@ -17,6 +17,14 @@ L'entretien comportemental structuré perd toute sa valeur si l'évaluation rest
 - **Biais de confirmation** : après une bonne première impression, on ne pose plus que des questions qui confirment. Parade : questions écrites à l'avance, identiques pour tous les candidats du poste.
 - **Effet de contraste** : un candidat moyen paraît excellent après un candidat faible. Parade : coter contre la grille du poste, jamais contre le candidat précédent.
 
+## Les biais de l'outil lui-même
+
+L'agent qui analyse un transcript a ses propres biais — à afficher, pas à nier :
+
+- **Prime à l'éloquence** : un récit bien structuré ressemble à une preuve A ; un candidat peu verbal, stressé ou non natif produit des récits plus pauvres *à comportement réel égal*. En cas de doute, la relance en entretien vaut plus que l'inférence sur transcript.
+- **L'IA propose, les humains décident** : le profil de matching est un avis consultatif. Aucune décision (poursuite, offre, arrêt) ne se prend sur la seule analyse automatisée — c'est aussi une exigence réglementaire (AI Act européen : le recrutement assisté par IA est classé à haut risque ; RGPD art. 22 : pas de décision entièrement automatisée).
+- **Transparence** : le candidat doit être informé qu'un outil d'IA participe à l'analyse des entretiens.
+
 ## Le protocole imposé par l'agent
 
 1. Les questions sont écrites **avant** de rencontrer le moindre candidat, et posées à tous.

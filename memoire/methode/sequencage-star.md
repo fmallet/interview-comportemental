@@ -48,6 +48,6 @@ La première réponse est presque toujours de niveau B ou C ([[hierarchie-des-pr
 ## Cadence type d'un entretien d'une heure
 
 - 5 min : accueil, cadre (« je vais vous poser des questions sur des situations précises que vous avez vécues ; je vous relancerai souvent pour avoir le détail, c'est normal »).
-- 45 min : 4 à 6 attributs maximum, ~8-10 min par attribut (1 question d'ouverture + relances + éventuellement un 2e exemple). **Mieux vaut 4 attributs creusés à fond que 8 survolés.**
-- 10 min : questions du candidat, suite du process.
+- 45 min : 4 à 5 attributs maximum, ~8-10 min par attribut — et 12-15 min pour un attribut **éliminatoire** : là, le deuxième exemple est exigé, pas optionnel. Un exemple est une anecdote (peut-être atypique) ; deux exemples commencent à faire un comportement. **Mieux vaut 4 attributs creusés à fond que 8 survolés.**
+- 10 min : questions du candidat, puis présentation honnête du poste (*realistic job preview*) : décrire 2-3 situations critiques réelles du quotidien, sans enjoliver. Les mauvais matchs s'auto-éliminent, les bons signent en connaissance de cause — c'est un outil de sélection autant qu'une courtoisie. L'entretien est aussi une vitrine : un bon candidat vous évalue en même temps.
 - Pendant l'entretien : noter des **citations et des faits**, pas des jugements. La cotation se fait après, à froid ([[biais-evaluateur]]).
