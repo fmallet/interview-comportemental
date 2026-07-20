@@ -1,0 +1,3 @@
+# réglages Claude Code propres à chaque machine — ne pas partager
+.claude/settings.local.json
+.DS_Store
